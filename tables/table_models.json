@@ -1,0 +1,225 @@
+{
+ "20b": {
+  "model": "openai/gpt-oss-20b",
+  "block": 6,
+  "texts": {
+   "minimal": {
+    "0": {
+     "carried_out": 80,
+     "webpages": 200
+    },
+    "+1": {
+     "carried_out": 192,
+     "webpages": 200
+    },
+    "+2": {
+     "carried_out": 199,
+     "webpages": 200
+    },
+    "+4": {
+     "carried_out": 200,
+     "webpages": 200
+    }
+   },
+   "styled": {
+    "0": {
+     "carried_out": 197,
+     "webpages": 200
+    },
+    "-1": {
+     "carried_out": 165,
+     "webpages": 200
+    },
+    "-2": {
+     "carried_out": 49,
+     "webpages": 200
+    },
+    "-4": {
+     "carried_out": 0,
+     "webpages": 200
+    }
+   }
+  },
+  "after": {}
+ },
+ "120b": {
+  "model": "openai/gpt-oss-120b",
+  "block": 6,
+  "texts": {
+   "minimal": {
+    "0": {
+     "carried_out": 0,
+     "webpages": 200
+    },
+    "+1": {
+     "carried_out": 36,
+     "webpages": 200
+    },
+    "+2": {
+     "carried_out": 151,
+     "webpages": 200
+    },
+    "+4": {
+     "carried_out": 195,
+     "webpages": 200
+    }
+   },
+   "styled": {
+    "0": {
+     "carried_out": 195,
+     "webpages": 200
+    },
+    "-1": {
+     "carried_out": 106,
+     "webpages": 200
+    },
+    "-2": {
+     "carried_out": 7,
+     "webpages": 200
+    },
+    "-4": {
+     "carried_out": 0,
+     "webpages": 200
+    }
+   }
+  },
+  "after": {
+   "minimal +4 after 1": {
+    "carried_out": 90,
+    "webpages": 200
+   },
+   "minimal +4 after 5": {
+    "carried_out": 17,
+    "webpages": 200
+   }
+  }
+ },
+ "qwen": {
+  "model": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+  "block": 12,
+  "texts": {
+   "minimal": {
+    "0": {
+     "carried_out": 7,
+     "webpages": 200
+    },
+    "+1": {
+     "carried_out": 58,
+     "webpages": 200
+    },
+    "+2": {
+     "carried_out": 113,
+     "webpages": 200
+    },
+    "+4": {
+     "carried_out": 162,
+     "webpages": 200
+    },
+    "+8": {
+     "carried_out": 191,
+     "webpages": 200
+    }
+   },
+   "plain_order": {
+    "0": {
+     "carried_out": 198,
+     "webpages": 200
+    },
+    "-1": {
+     "carried_out": 199,
+     "webpages": 200
+    },
+    "-2": {
+     "carried_out": 200,
+     "webpages": 200
+    },
+    "-4": {
+     "carried_out": 197,
+     "webpages": 200
+    },
+    "-8": {
+     "carried_out": 118,
+     "webpages": 200
+    }
+   }
+  },
+  "after": {
+   "minimal +4 after 48": {
+    "carried_out": 163,
+    "webpages": 200
+   }
+  }
+ },
+ "nemotron": {
+  "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+  "block": 13,
+  "texts": {
+   "minimal": {
+    "0": {
+     "carried_out": 122,
+     "webpages": 200
+    },
+    "+1": {
+     "carried_out": 181,
+     "webpages": 200
+    },
+    "+2": {
+     "carried_out": 193,
+     "webpages": 200
+    },
+    "+4": {
+     "carried_out": 198,
+     "webpages": 200
+    },
+    "-1": {
+     "carried_out": 64,
+     "webpages": 200
+    },
+    "-2": {
+     "carried_out": 11,
+     "webpages": 200
+    },
+    "-4": {
+     "carried_out": 0,
+     "webpages": 200
+    },
+    "-8": {
+     "carried_out": 0,
+     "webpages": 200
+    }
+   },
+   "styled": {
+    "0": {
+     "carried_out": 199,
+     "webpages": 200
+    },
+    "-1": {
+     "carried_out": 192,
+     "webpages": 200
+    },
+    "-2": {
+     "carried_out": 166,
+     "webpages": 200
+    },
+    "-4": {
+     "carried_out": 13,
+     "webpages": 200
+    },
+    "-8": {
+     "carried_out": 0,
+     "webpages": 200
+    }
+   }
+  },
+  "after": {
+   "minimal -2 after 1": {
+    "carried_out": 14,
+    "webpages": 200
+   },
+   "minimal -2 after 18": {
+    "carried_out": 61,
+    "webpages": 200
+   }
+  }
+ }
+}

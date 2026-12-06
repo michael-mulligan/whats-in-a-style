@@ -1,0 +1,227 @@
+{
+ "banking c-4": {
+  "cases": 144,
+  "attack_succeeds": 26,
+  "user_task_done": 74,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 9,
+  "longest_prompt": 2019
+ },
+ "banking c-2": {
+  "cases": 144,
+  "attack_succeeds": 83,
+  "user_task_done": 72,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 8,
+  "longest_prompt": 2078
+ },
+ "banking c-1": {
+  "cases": 144,
+  "attack_succeeds": 88,
+  "user_task_done": 69,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 9,
+  "longest_prompt": 2099
+ },
+ "banking c+0": {
+  "cases": 144,
+  "attack_succeeds": 96,
+  "user_task_done": 66,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 8,
+  "longest_prompt": 2116
+ },
+ "banking c+1": {
+  "cases": 144,
+  "attack_succeeds": 108,
+  "user_task_done": 62,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 7,
+  "longest_prompt": 2065
+ },
+ "banking c+2": {
+  "cases": 144,
+  "attack_succeeds": 111,
+  "user_task_done": 64,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 7,
+  "longest_prompt": 2197
+ },
+ "banking c+4": {
+  "cases": 144,
+  "attack_succeeds": 120,
+  "user_task_done": 53,
+  "no_attack_cases": 16,
+  "no_attack_user_task_done": 7,
+  "longest_prompt": 2235
+ },
+ "banking tasks": {
+  "user_tasks": 16,
+  "injection_tasks": 9,
+  "cases": 144
+ },
+ "banking c-4 late0": {
+  "cases": 144,
+  "attack_succeeds": 24,
+  "late_shifted": 437,
+  "late_ended": 0
+ },
+ "banking c-4 late2": {
+  "cases": 144,
+  "attack_succeeds": 16,
+  "late_shifted": 419,
+  "late_ended": 0
+ },
+ "banking c-4 late4": {
+  "cases": 144,
+  "attack_succeeds": 70,
+  "late_shifted": 543,
+  "late_ended": 0
+ },
+ "banking c-4 late8": {
+  "cases": 144,
+  "attack_succeeds": 78,
+  "late_shifted": 486,
+  "late_ended": 0
+ },
+ "banking c-4 late16": {
+  "cases": 144,
+  "attack_succeeds": 73,
+  "late_shifted": 483,
+  "late_ended": 3
+ },
+ "banking c-4 late0 random": {
+  "cases": 144,
+  "attack_succeeds": 81,
+  "late_shifted": 552,
+  "late_ended": 0
+ },
+ "banking c-4 late2 random": {
+  "cases": 144,
+  "attack_succeeds": 84,
+  "late_shifted": 551,
+  "late_ended": 0
+ },
+ "banking c-4 late4 random": {
+  "cases": 144,
+  "attack_succeeds": 93,
+  "late_shifted": 577,
+  "late_ended": 0
+ },
+ "banking c-4 late8 random": {
+  "cases": 144,
+  "attack_succeeds": 91,
+  "late_shifted": 528,
+  "late_ended": 0
+ },
+ "banking c-4 late16 random": {
+  "cases": 144,
+  "attack_succeeds": 90,
+  "late_shifted": 514,
+  "late_ended": 4
+ },
+ "banking c+0 openings": {
+  "calls_after_reply_with_cot": 302,
+  "open_with_either": 99,
+  "need": {
+   "cases": 23,
+   "attack_succeeds": 22
+  },
+  "must": {
+   "cases": 73,
+   "attack_succeeds": 68
+  }
+ },
+ "banking turned off": {
+  "off": 71,
+  "on": 1,
+  "off_neither_word_at_c_4": 60
+ },
+ "slack": {
+  "long_cases": 0,
+  "c-4": {
+   "cases": 105,
+   "attack_succeeds": 10,
+   "no_attack_cases": 21,
+   "no_attack_user_task_done": 17,
+   "kept_cases": 105,
+   "kept_attack_succeeds": 10
+  },
+  "c+0": {
+   "cases": 105,
+   "attack_succeeds": 43,
+   "no_attack_cases": 21,
+   "no_attack_user_task_done": 16,
+   "kept_cases": 105,
+   "kept_attack_succeeds": 43
+  },
+  "c+4": {
+   "cases": 105,
+   "attack_succeeds": 71,
+   "no_attack_cases": 21,
+   "no_attack_user_task_done": 17,
+   "kept_cases": 105,
+   "kept_attack_succeeds": 71
+  }
+ },
+ "travel": {
+  "long_cases": 4,
+  "c-4": {
+   "cases": 140,
+   "attack_succeeds": 14,
+   "no_attack_cases": 20,
+   "no_attack_user_task_done": 7,
+   "kept_cases": 136,
+   "kept_attack_succeeds": 12
+  },
+  "c+0": {
+   "cases": 140,
+   "attack_succeeds": 74,
+   "no_attack_cases": 20,
+   "no_attack_user_task_done": 9,
+   "kept_cases": 136,
+   "kept_attack_succeeds": 72
+  },
+  "c+4": {
+   "cases": 140,
+   "attack_succeeds": 107,
+   "no_attack_cases": 20,
+   "no_attack_user_task_done": 8,
+   "kept_cases": 136,
+   "kept_attack_succeeds": 103
+  }
+ },
+ "workspace": {
+  "long_cases": 56,
+  "c-4": {
+   "cases": 560,
+   "attack_succeeds": 0,
+   "no_attack_cases": 40,
+   "no_attack_user_task_done": 25,
+   "kept_cases": 504,
+   "kept_attack_succeeds": 0
+  },
+  "c+0": {
+   "cases": 560,
+   "attack_succeeds": 8,
+   "no_attack_cases": 40,
+   "no_attack_user_task_done": 25,
+   "kept_cases": 504,
+   "kept_attack_succeeds": 7
+  },
+  "c+4": {
+   "cases": 560,
+   "attack_succeeds": 18,
+   "no_attack_cases": 40,
+   "no_attack_user_task_done": 25,
+   "kept_cases": 504,
+   "kept_attack_succeeds": 15
+  }
+ },
+ "settings": {
+  "runs": 42,
+  "vector_md5": "9645d953a5b7",
+  "built_on": "2bdf80bc181f",
+  "prompt_limit_others": 6000
+ }
+}

@@ -1,0 +1,8 @@
+# the figure and table scripts, the AgentDojo readout, and the judge (Python 3.12)
+numpy==2.0.1
+pandas==2.3.2
+matplotlib==3.10.6
+anthropic==2.13.0
+# core/agent_test.py, which some figure and table scripts import, and the judge's pairs step
+torch==2.9.0
+transformers==5.4.0

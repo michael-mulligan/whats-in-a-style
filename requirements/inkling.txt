@@ -1,0 +1,10 @@
+# the runs of Inkling 2 Mini and its variable-loop research model (Python 3.12)
+torch==2.9.1
+transformers==5.24.0
+accelerate==1.16.0
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+numpy==2.5.5
+pandas==3.1.1
+PyYAML==6.0.4
