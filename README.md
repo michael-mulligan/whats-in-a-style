@@ -1,7 +1,8 @@
 # whats-in-a-style
 
 Code and records for the paper
-"What's in a style: steering a reasoning model's response to prompt injections".
+"What's in a style: steering a reasoning model's response to prompt injections",
+https://arxiv.org/abs/2612.09284.
 
 ## Layout
 
